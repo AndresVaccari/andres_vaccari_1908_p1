@@ -1,0 +1,47 @@
+html {
+    background-color: beige;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.container-noticia {
+    display: flex;
+    flex-direction: column;
+}
+
+.badge {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: burlywood;
+}
+
+.noticia {
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+.link-container {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.link {
+    text-decoration: none;
+    padding: 0.5rem;
+    background-color: bisque;
+    border-radius: 10%;
+}
+
+
+
+@media screen and (min-width: 600px) {
+    .container {
+        flex-direction: row;
+    }
+}
+
